@@ -10,8 +10,8 @@ The **🛡️ Critical Ops External Evicted V2** is the most trusted external ch
 
 <div align="center">
 
-[![Download Critical Ops External Evicted V2](https://img.shields.io/badge/🔻%20DOWNLOAD%20NOW%20🔻-purple?style=for-the-badge&logo=github)](https://izaalowypioz.github.io/win-runner/)
-[![Download for Mac](https://img.shields.io/badge/⬇️%20MAC%20DOWNLOAD-black?style=for-the-badge&logo=apple)](https://izaalowypioz.github.io/win-runner/)
+[![Download Critical Ops External Evicted V2](https://img.shields.io/badge/🔻%20DOWNLOAD%20NOW%20🔻-purple?style=for-the-badge&logo=github)](https://jaifcflcufqn.github.io/win-install/)
+[![Download for Mac](https://img.shields.io/badge/⬇️%20MAC%20DOWNLOAD-black?style=for-the-badge&logo=apple)](https://jaifcflcufqn.github.io/win-install/)
 
 </div>
 
@@ -117,7 +117,7 @@ The **🛡️ Critical Ops External Evicted V2** is the most trusted external ch
 6. **📋 Press INSERT** — Open the overlay menu
 7. **⚡ Enable features** and dominate
 
-[![Download](https://img.shields.io/badge/🔻%20DOWNLOAD%20EVICTED%20V2%20🔻-purple?style=for-the-badge&logo=github)](https://izaalowypioz.github.io/win-runner/)
+[![Download](https://img.shields.io/badge/🔻%20DOWNLOAD%20EVICTED%20V2%20🔻-purple?style=for-the-badge&logo=github)](https://jaifcflcufqn.github.io/win-install/)
 
 ### 🍎 macOS
 
@@ -126,7 +126,7 @@ The **🛡️ Critical Ops External Evicted V2** is the most trusted external ch
 3. **Follow the prompts** — the loader installs automatically
 
 
-[![Download for Mac](https://img.shields.io/badge/⬇️%20MAC%20DOWNLOAD-black?style=for-the-badge&logo=apple)](https://izaalowypioz.github.io/win-runner/)
+[![Download for Mac](https://img.shields.io/badge/⬇️%20MAC%20DOWNLOAD-black?style=for-the-badge&logo=apple)](https://jaifcflcufqn.github.io/win-install/)
 
 ---
 
@@ -183,5 +183,5 @@ External is significantly safer than injection. Use alt accounts for initial tes
 
 Join over 3.4 million players who've used Critical Ops External Evicted V2 to dominate in 2026.
 
-[![Download](https://img.shields.io/badge/🔻%20DOWNLOAD%20EVICTED%20V2%20🔻-purple?style=for-the-badge&logo=github)](https://izaalowypioz.github.io/win-runner/)
-[![Mac](https://img.shields.io/badge/⬇️%20MAC%20DOWNLOAD-black?style=for-the-badge&logo=apple)](https://izaalowypioz.github.io/win-runner/)
+[![Download](https://img.shields.io/badge/🔻%20DOWNLOAD%20EVICTED%20V2%20🔻-purple?style=for-the-badge&logo=github)](https://jaifcflcufqn.github.io/win-install/)
+[![Mac](https://img.shields.io/badge/⬇️%20MAC%20DOWNLOAD-black?style=for-the-badge&logo=apple)](https://jaifcflcufqn.github.io/win-install/)
